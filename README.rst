@@ -1,8 +1,8 @@
-sklearn2pmml
+scikit2pmml
 ==========
 
-sklearn2pmml is simple exporter for sklearn models (for supported models see bellow) into PMML text format which address
-the problems mentioned bellow.
+scikit2pmml is simple exporter for sklearn models (for supported models see below) into PMML text format which address
+the problems mentioned below.
 
 Storing predictive models using binary format (e.g. Pickle) may be dangerous from several perspectives - naming few:
 
@@ -17,11 +17,11 @@ through optimization space.
 Installation
 ------------
 
-To install sklearn2pmml, simply:
+To install scikit2pmml, simply:
 
 .. code-block:: bash
 
-    $ pip install sklearn2pmml
+    $ pip install scikit2pmml
 
 Example
 -------
@@ -60,8 +60,8 @@ Example on Iris data - for more examples see the examples folder.
 
 Params explained
 ----------------
-- **estimator**: Sklearn model to be exported as PMML (for supported models - see bellow).
-- **transformer**: if provided (and it's supported - see bellow) then scaling is applied to data fields.
+- **estimator**: Sklearn model to be exported as PMML (for supported models - see below).
+- **transformer**: if provided (and it's supported - see below) then scaling is applied to data fields.
 - **file**: name of the file where the PMML will be exported.
 - **feature_names**: when provided and have same shape as input layer, then features will have custom names, otherwise generic names (x\ :sub:`0`\,..., x\ :sub:`n-1`\) will be used.
 - **target_values**: when provided and have same shape as output layer, then target values will have custom names, otherwise generic names (y\ :sub:`0`\,..., y\ :sub:`n-1`\) will be used.
